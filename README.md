@@ -4,5 +4,7 @@ Bu depo, C++ öğrenirken karşılaştığım konuları kısa notlar ve örnekle
 
 ## Notlar
 
+
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | Donguler | [donguler/donguler.md](donguler/donguler.md) |
